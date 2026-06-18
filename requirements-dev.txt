@@ -1,0 +1,11 @@
+# Extra dependencies for local development: running the test suite and
+# the Jupyter analysis notebook, plus an in-memory MongoDB mock so both
+# work without a real database. Install on top of requirements.txt:
+#
+#   pip install -r requirements.txt -r requirements-dev.txt
+#
+jupyter==1.1.1
+nbconvert==7.17.1
+ipykernel==7.3.0
+mongomock==4.3.0
+pytest==8.4.2
