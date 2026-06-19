@@ -70,7 +70,7 @@ python app.py
 ```
 
 Opens on `http://localhost:5000` (port comes from `PORT` in `.env`, default
-`5000`). Fill out the form — age, gender, total income, then check any of
+`5000`). Fill out the form ,age, gender, total income, then check any of
 the 5 expense categories and enter an amount for each one checked — and
 submit. Each submission is inserted into the `survey_responses` collection.
 
@@ -106,8 +106,8 @@ jupyter nbconvert --to notebook --execute --inplace notebook/analysis.ipynb
 
 The notebook loads `data/survey_data.csv` and produces:
 
-1. `charts/01_ages_highest_income.png` — ages with the highest income.
-2. `charts/02_gender_spending_by_category.png` — gender distribution across the 5 spending categories.
+1. `charts/01_ages_highest_income.png`, ages with the highest income.
+2. `charts/02_gender_spending_by_category.png` ,gender distribution across the 5 spending categories.
 
 ## Client presentation
 
@@ -150,7 +150,7 @@ Beanstalk configuration; deploying requires an AWS account and the EB CLI.
    ([AWS EB CLI setup docs](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/eb-cli3.html))
 
 2. **Provide a real MongoDB instance.** Elastic Beanstalk runs the
-   container only — point it at a managed database such as MongoDB Atlas.
+   container only ,point it at a managed database such as MongoDB Atlas.
    Note its connection string for the next step.
 
 3. **Initialize the EB application** from the project root:
@@ -168,7 +168,7 @@ Beanstalk configuration; deploying requires an AWS account and the EB CLI.
 
    Elastic Beanstalk's Docker platform routes traffic to container port
    `5000` by default, which is why the `Dockerfile`, `docker-compose.yml`,
-   and `app.py` all default to `5000` — no extra port configuration is
+   and `app.py` all default to `5000` ,no extra port configuration is
    needed. `.ebextensions/healthcheck.config` points EB's health check at
    `/health` instead of `/`.
 
